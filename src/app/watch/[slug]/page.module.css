@@ -1,0 +1,66 @@
+.page {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 88% 9%, rgba(229, 9, 20, 0.14), transparent 28%),
+    #070708;
+}
+
+.content {
+  padding: 22px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 18px;
+}
+
+.playerCard,
+.info {
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.playerCard {
+  padding: 10px;
+}
+
+.player {
+  width: 100%;
+  border-radius: 14px;
+  min-height: 320px;
+  background: black;
+}
+
+.info {
+  padding: 20px;
+}
+
+.info h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  line-height: 0.95;
+}
+
+.info p {
+  margin-top: 10px;
+  color: var(--text-soft);
+  line-height: 1.6;
+}
+
+.info ul {
+  margin-top: 14px;
+  padding-left: 16px;
+  display: grid;
+  gap: 5px;
+  color: var(--text-soft);
+}
+
+.info :global(.btn) {
+  margin-top: 14px;
+}
+
+@media (max-width: 980px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+}

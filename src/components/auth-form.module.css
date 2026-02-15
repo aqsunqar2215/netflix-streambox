@@ -1,0 +1,94 @@
+.card {
+  width: min(430px, 100%);
+  border-radius: 26px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background:
+    linear-gradient(155deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02)),
+    rgba(12, 12, 12, 0.8);
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.55);
+  padding: 34px 30px 28px;
+  backdrop-filter: blur(8px);
+}
+
+.card h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  letter-spacing: 0.8px;
+  font-size: 2.2rem;
+  font-weight: 400;
+}
+
+.card p {
+  margin-top: 8px;
+  color: var(--text-soft);
+}
+
+.form {
+  margin-top: 26px;
+  display: grid;
+  gap: 14px;
+}
+
+.form label {
+  display: grid;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: var(--text-soft);
+}
+
+.form input {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(0, 0, 0, 0.4);
+  color: var(--text-main);
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 180ms ease, transform 180ms ease;
+}
+
+.form input:focus {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+
+.form button {
+  margin-top: 4px;
+  border: 0;
+  border-radius: 12px;
+  background: linear-gradient(105deg, #ff2f48, #e30913);
+  color: white;
+  font-weight: 700;
+  font-size: 0.98rem;
+  padding: 13px 14px;
+  cursor: pointer;
+  transition: transform 180ms ease, box-shadow 180ms ease, opacity 180ms ease;
+}
+
+.form button:disabled {
+  opacity: 0.66;
+  cursor: not-allowed;
+}
+
+.form button:not(:disabled):hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 30px rgba(229, 9, 20, 0.34);
+}
+
+.switch {
+  margin-top: 18px;
+  color: var(--text-soft);
+  font-size: 0.95rem;
+}
+
+.switch a {
+  color: #ffd5da;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.error {
+  margin: 0;
+  font-size: 0.88rem;
+  color: #ffb1b9;
+}
